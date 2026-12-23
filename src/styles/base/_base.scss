@@ -57,6 +57,14 @@ footer{
 
 /* Medium Devices, Desktops, Large Devices, Wide Screens */
 
+main {
+    // Keeps the page's own z-indexes (video overlay, play button...) below the header and its mobile menu.
+    position: relative;
+    z-index: 0;
+    // Breathing room at the end of every page (there is no footer).
+    padding-bottom: 60px;
+}
+
 @media only screen and (min-width: $min-width-md) {
     header,
     footer,
@@ -67,6 +75,7 @@ footer{
     }
     main {
         margin: auto;
+        padding-bottom: 80px;
     }
 }
 

@@ -147,20 +147,26 @@ header {
       position: absolute;
       width: 100%;
       left: 0;
-      top: -220%;
+      top: 0;
+      // Moved up by its own height, so it is fully off screen however many links it has.
+      transform: translateY(-100%);
+      visibility: hidden;
       display: flex;
       flex-direction: column;
       background-color: #ffffff;
       padding: 40px 0;
       z-index: 300;
-      transition: top ease-in-out 0.5s;
+      transition:
+        transform ease-in-out 0.5s,
+        visibility 0.5s;
       border-bottom: 1px solid #000000;
       div {
         padding: 10px 0;
       }
     }
     .menuWrapper.mobile.open {
-      top: 0;
+      transform: none;
+      visibility: visible;
     }
     .burgerMenu {
       z-index: 400;
