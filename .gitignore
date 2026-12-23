@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# netlify
+.netlify/
+
+# env & secrets
+.env
+.env*.local
+*CREDS*
+
+# misc
+.DS_Store
+npm-debug.log*
+
+# old Gatsby code kept for reference during the migration
+legacy-gatsby/
