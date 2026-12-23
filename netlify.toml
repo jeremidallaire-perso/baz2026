@@ -1,5 +1,6 @@
 [build]
-  command = "npm run build"
+  # Netlify restores .next/cache between builds. Drop the cached Prismic responses so each rebuild gets the latest content.
+  command = "rm -rf .next/cache/fetch-cache && npm run build"
   publish = ".next"
 
 [build.environment]
